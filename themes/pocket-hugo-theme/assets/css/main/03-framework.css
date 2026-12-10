@@ -67,7 +67,7 @@ img { max-width: 100%; display: block; }
   min-width: 0;
   max-width: calc(100% - 168px);
 }
-.site-brand__avatar img { width: 84px; height: 84px; object-fit: cover; border-radius: 50%; }
+.site-brand__avatar img { width: 84px; height: 84px; object-fit: cover; /*border-radius: 50%;*/ }
 .site-brand__avatar img,
 .post-card__cover img,
 .article-page__cover img,
